@@ -1,0 +1,4 @@
+policy,targeted,cost,net_profit,roi
+A. Recency,333,4995,-4995.0,-1.0
+B. Churn-only,333,4995,-4995.0,-1.0
+C. Expected value,333,4995,4493.14,0.8995271771771771

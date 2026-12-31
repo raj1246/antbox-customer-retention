@@ -559,11 +559,13 @@ with tab3:
 
     st.subheader("Customer Lookup")
 
+    customer_options = sorted(
+        d["Customer ID"].unique()
+    )
+
     customer = st.selectbox(
         "Customer ID",
-        sorted(
-            d["Customer ID"].unique()
-        )
+        customer_options
     )
 
     c = d[
@@ -585,7 +587,6 @@ with tab3:
         )
 
     with c_col:
-
         if c["expected_value"] > 0:
             st.success("TARGET")
         else:
